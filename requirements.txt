@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+passlib
+bcrypt<4.1.0
+pyjwt
+pydantic[email]
+alembic
+python-multipart
